@@ -43,6 +43,7 @@ sub headline {
   $output .=
     "<H2><FONT COLOR='RED'>Esztergom (Strigoniense): the day hours are being restored from the 2014 <I>Psalterium Strigoniense</I>. Proper texts and Matins are not yet complete.</FONT></H2>\n"
     
+    "<H2><FONT COLOR='RED'>Esztergom (Strigoniense): the day hours are being restored from the 2014 <I>Psalterium Strigoniense</I>. Proper texts and Matins are not yet complete. The sanctoral is temporarily suppressed; where a complete temporal office exists, only that office is shown.</FONT></H2>\n"
 
   if ($variant eq 'P') {
     $output .= par_c(<<"PrintTag");
