@@ -40,9 +40,12 @@ sub headline {
     "<H2><FONT COLOR='RED'>Please note that 'Ad Matutinum' for this version ($vers) is still incomplete and under construction.</FONT></H2>\n"
     if (($vers =~ /1617/ && $month > 3 && $month < 11) || ($vers =~ /Cist/i && $month > 7)) && $hora =~ /Matutinum/;
 
-    if ($vers =~ /Strigoniense/i);
-  $output .=
-    "<H2><FONT COLOR='RED'>Esztergom (Strigoniense): the day hours use the 2014 <I>Psalterium Strigoniense</I>. While the proper and calendar are being prepared, every day and season uses the ordinary weekly office, and Tridentine proper texts are not substituted. Matins is not yet available.</FONT></H2>\n"
+  if ($vers =~ /Strigoniense/i) {
+    my $warning = strig_translate_text('Strigoniense warning', $lang1);
+    $warning =~ s/%s/$vers/g;
+    $output .=
+      "<H2><FONT COLOR='RED'>$warning</FONT></H2>\n";
+  }
 
   if ($variant eq 'P') {
     $output .= par_c(<<"PrintTag");
