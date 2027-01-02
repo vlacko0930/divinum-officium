@@ -2,10 +2,10 @@
 v. Mi Atyánk, ki vagy a mennyekben,~
 Szenteltessék meg a te neved;~
 Jöjjön el a te országod;~
-Legyen meg a te akaratod, miképpen a mennyben, azonképpen itt a földön is.
+Legyen meg a te akaratod, miképen mennyben, azonképpen itt a földön is.
 Mindennapi kenyerünket add meg nekünk ma;~
 És bocsásd meg a mi vétkeinket, miképpen mi is megbocsátunk az ellenünk vétkezőknek;~
-És ne vígy minket kísértésbe,~
+És ne vígy minket a kísértésbe,~
 De szabadíts meg a gonosztól!~
 Ámen.
 
@@ -14,18 +14,7 @@ v. Üdvözlégy Mária, malaszttal teljes, Az Úr van teveled, Áldott vagy te a
 Asszonyunk, Szűz Mária, Istennek szent Anyja, Imádkozzál érettünk, bűnösökért, most és halálunk óráján. Ámen.
 
 [Credo]
-v. Hiszek egy Istenben, mindenható Atyában, mennynek és földnek Teremtőjében.
-És a Jézus Krisztusban, Istennek egyszülött Fiában, a mi Urunkban;~
-ki fogantaték Szentlélektől, születék Szűz Máriától; kínzaték Poncius Pilátus alatt;~
-megfeszítették, meghala és eltemetteték.~
-Szálla alá a poklokra, harmadnapon halottaiból feltámada;~
-fölméne a mennyekbe, ott ül a mindenható Atyaistennek jobbja felől;~
-onnan lészen eljövendő ítélni eleveneket és holtakat.
-Hiszek Szentlélekben.~
-Katolikus keresztény Anyaszentegyházat;~
-a szenteknek egyességét, a bűneinknek bocsánatát;~
-testnek feltámadását és az örök életet.~
-Ámen.
+Hitvallás
 
 [Gloria]
 V. Dicsőség az Atyának, és a Fiúnak, és Szentlélek Istennek;
@@ -69,16 +58,16 @@ R. Ámen.
 
 [Confiteor]
 v. Gyónom a mindenható Istennek~
-a boldogságos mindenkor szeplőtelen Szűz Máriának~
+a boldogságos mindenkor Szűz Máriának~
 Szent Mihály arkangyalnak,~
-Keresztelő szent Jánosnak,~
+Keresztelő Szent Jánosnak,~
 Szent Péter és Pál apostoloknak~
 és minden szenteknek:~
 hogy sokat vétkeztem gondolattal, szóval és cselekedettel.~
 Én vétkem, én vétkem, én igen nagy vétkem.~
-Kérem ezért a Boldogságos mindenkor szeplőtelen Szűz Máriát,~
+Kérem ezért a Boldogságos mindenkor Szűz Máriát,~
 Szent Mihály arkangyalt,~
-Keresztelő szent Jánost,~
+Keresztelő Szent Jánost,~
 Szent Péter és Pál apostolokat~
 és minden szenteket~
 Imádkozzanak érettem Urunknál Istenünknél.
@@ -212,10 +201,6 @@ dicséretét megvalósítottad, engedd hogy Egyházad imáját elmondhassam. Ám
 
 [Post]
 
-[Conclmart]
-V. Et alibi aliorum plurimorum sanctorum martyrum et confessorum, atque sanctarum virginum.
-$Deo gratias
-
 [DefunctV]
 &Dominus_vobiscum
 &Benedicamus_Domino
@@ -234,30 +219,5 @@ v. Könyörögjünk.
 
 [Ultima Evangelium]
 v. Szent János ++ Apostol evangéliumának kezdete.
-!Joann. 1, 1-14
-Kezdetben volt az Ige, az Ige Istennél volt, és Isten volt az Ige, Ô volt kezdetben Istennél. Minden általa lett, nélküle semmi sem lett, ami lett. Benne az élet volt, s az élet volt az emberek világossága. A világosság világít a sötétségben, de a sötétség nem fogta fel.
-Föllépett egy ember, az Isten küldte, s János volt a neve. Azért jött, hogy tanúságot tegyen, tanúságot a világosságról, hogy mindenki higgyen általa. Nem ő volt a világosság, csak tanúságot kellett tennie a világosságról.
-Az Ige volt az igazi világosság, amely minden embert megvilágosít. A világba jött, a világban volt, általa lett a világ, mégsem ismerte föl a világ. A tulajdonába jött, de övéi nem fogadták be. Ám akik befogadták, azoknak hatalmat adott, hogy Isten gyermekei legyenek. Azoknak, akik hisznek nevében, akik nem a vérnek vagy a testnek a vágyából s nem is a férfi akaratából, hanem Istentől születtek. (Itt letérdelünk) S az Ige testté lett, és közöttünk élt. Láttuk dicsőségét, az Atya Egyszülöttének dicsőségét, akit kegyelem és igazság tölt be.
-
-[Oratio]
-Oratio
-
-[Lectio]
-Olvasmány
-
-[Graduale]
-Graduale
-
-[Incipit]
-Kezdet
-
-[Evangelium]
-Evangélium
-
-[ ]
-
-[Credo]
-Credo
-
-[Commemoratio]
-Megemlékezés
+!Jn 1, 1-14
+Kezdetben volt az Ige, és az Ige Istennél volt és Isten volt az Ige. Ez volt kezdetben az Istennél. Mindenek ő általa lettek, és nála nélkül semmi sem lett, ami lett. Őbenne élet volt és az élet volt az emberek világossága. És a világosság a sötétségben világít, de a sötétség azt föl nem fogta. Vala egy ember, Istentől küldve, kinek neve volt János. Ez tanuságul jöve, hogy tanuskodjék a világosságról, hogy mindenki higgyen őáltala. Nem volt ő a világosság, hanem hogy tanuságot tegyen a világosságról. Az igazi világosság volt, mely megvilágosít minden világrajövő embert. A világban vala, és a világ őáltala lett, és a világ őt meg nem ismeré. Tulajdonába jöve, de övéi őt be nem fogadták. Mindazoknak pedig, kik befogadták, hatalmat ada, hogy Isten gyermekeivé legyenek, azoknak, kik hisznek az ő nevében, kik nem a vérből, sem a test ösztönéből, sem nem a férfi indulatjából, hanem Istentől születtek. (Térdet hajt e szavakkal:) És az Ige testté lőn, és miköztünk lakozék; (És felkelve folytatja:) és látták az ő dicsőségét, mint az Atya egyszülöttének dicsőségét, ki tele volt malaszttal és igazsággal.
