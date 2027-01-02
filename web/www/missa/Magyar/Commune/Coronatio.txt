@@ -4,6 +4,10 @@ Missa Votiva in Creatione et Coronatione Papae et in die anniversarii
 [Missa]
 Statuit (altera)
 
+[Oratio]
+Isten, minden hívő pásztora és kormányzója, tekints kegyelmesen N. szolgádra, kit Egyházad főpásztorává rendeltél: s add neki, kérünk, hogy mindazoknak, akiknek elöljárója lett, szavával és példájával javukra legyen, hogy így a rábízott nyájjal együtt az örök életre eljuthassson. 
+$Per Dominum
+
 [Lectio]
 Olvasmány szent Péter apostol első leveléből
 !1Pt 1:1 - 7.
@@ -20,8 +24,20 @@ Te Péter vagy, és erre a kősziklára fogom építeni egyházamat. Allelúja.
 [Evangelium]
 Evangélium + szent Máté Apostol kőnyvéből
 !Mt 16:13-19
-v. Amikor Jézus Fülöp Cezáreájának vidékére ért, megkérdezte tanítványaitól: „Kinek tartják az emberek az Emberfiát?” Így válaszoltak: „Van, aki Keresztelő Jánosnak, van, aki Illésnek, Jeremiásnak vagy valamelyik másik prófétának.” Jézus most hozzájuk fordult: „Hát ti mit mondtok, ki vagyok?” Simon Péter válaszolt: „Te vagy Krisztus, az élő Isten Fia.” Erre Jézus azt mondta neki: „Boldog vagy, Simon, Jónás fia, mert nem a test és vér nyilatkoztatta ki ezt neked, hanem az én mennyei Atyám. Én is mondom neked: Péter vagy, erre a sziklára építem egyházamat, s az alvilág kapui sem vesznek rajta erőt. Neked adom a mennyek országa kulcsait. Amit megkötsz a földön, a mennyben is meg lesz kötve, s amit feloldasz a földön, a mennyben is fel lesz oldva.”
+v. Az időben : Jézus Fülöp Cezareájának környékére ment, és kérdezé tanítványait, mondván: Kinek tartják az emberek az Emberfiát? Ők pedig mondják: Némelyek Keresztelő Jánosnak, mások Illésnek, mások pedig Jeremiásnak, vagy egynek a próféták közül. Mondá nekik Jézus: Hát ti kinek mondotok engem? Felelvén Simon Péter, mondá: Te vagy a Krisztus, az élő Isten fia. Jézus pedig felelvén, mondá neki: Boldog vagy Simon, Jónás fia, mert nem a test és vér nyilatkoztatta ki ezt neked, hanem az én Atyám, ki mennyekben vagyon. Én is mondom tehát neked, hogy te Péter vagy, és erre a kősziklára fogom építeni egyházamat, és a pokol kapui nem vesznek erőt rajta. És neked adom a mennyek országa kulcsait. És amit megkötendsz a földön, meg lészen kötve mennyekben is, és amit feloldandsz a földön, fel lészen oldva mennyekben is.
+
+[Offertorium]
+!Mt 16, 18-19
+Te Péter vagy és erre a kősziklára fogom építeni Egyházamat; és a pokol kapui nem vesznek erőt rajta; és neked adom a mennyek országa kulcsait. (Allelúja.)
+
+[Secreta]
+Engesztelődjél meg, kérünk, Urunk, felajánlott adományaink által, és N. szolgádat, kit egyházad főpásztorává rendeltél, vezéreld folytonos oltalmaddal. A mi Urunk.
+$Per Dominum
 
 [Communio]
 !Mt 16, 18
 Te Péter vagy, és erre a kősziklára fogom építeni egyházamat. (Allelúja.)
+
+[Postcommunio]
+Ez isteni szentség vétele, kérünk, Urunk, védjen meg minket és N. szolgádat, kit Egyházad főpásztorává rendeltél, és a reábízott nyájjal együtt mindenkor őrizze és erősítse meg. 
+$Per Dominum
